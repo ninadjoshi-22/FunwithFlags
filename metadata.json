@@ -1,0 +1,5 @@
+{
+  "name": "Fun with Flags",
+  "description": "A fun and interactive game where users guess the country flag from three options. The application keeps score and provides immediate feedback, powered by the Gemini API to generate endless quiz questions.",
+  "requestFramePermissions": []
+}
